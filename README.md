@@ -14,15 +14,25 @@ x install mypy
 
 ## Code insight
 
-Total: **201,575** lines of code across **653** files in the top 5 languages.
+Total: **201,586** lines of code across **653** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 153,244 | 15,614 | 22,575 | 450 |
-| C | 17,676 | 2,358 | 2,135 | 94 |
+| Python | 153,248 | 15,615 | 22,575 | 450 |
+| C | 17,683 | 2,363 | 2,136 | 94 |
 | ReStructuredText | 14,306 | 0 | 6,196 | 63 |
 | CHeader | 8,597 | 1,349 | 1,347 | 35 |
 | Cpp | 6,425 | 2,225 | 1,277 | 11 |
+
+## OpenSSF Scorecard
+
+Overall score: **6.8 / 10**
+
+Lowest-scoring checks:
+
+- **Security-Policy** (4/10) — security policy file detected
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -32,22 +42,22 @@ Total: **201,575** lines of code across **653** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 20,743 · **Forks**: 3,539 · **Open issues**: 12,273 · **Contributors**: 825
+- **Stars**: 20,745 · **Forks**: 3,545 · **Open issues**: 12,275 · **Contributors**: 825
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8198 · **Open PRs**: 565 · **Closed issues**: 9564 · **Open issues**: 2709 · **Commits**: 14067
+- **Releases**: 0 · **Merged PRs**: 8200 · **Open PRs**: 568 · **Closed issues**: 9564 · **Open issues**: 2711 · **Commits**: 14069
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 86 | 58 | 8 | 33 | 70 |
-| last60d | 2026-10-01 | 0 | 211 | 90 | 22 | 76 | 192 |
-| 90d | 2026-09-01 | 0 | 292 | 121 | 39 | 89 | 296 |
-| last180d | 2026-06-03 | 0 | 401 | 168 | 84 | 151 | 422 |
-| 360d | 2025-12-05 | 0 | 976 | 249 | 311 | 299 | 1063 |
-| last720d | 2024-12-10 | 0 | 1860 | 406 | 883 | 628 | 1887 |
+| 30d | 2026-11-01 | 0 | 88 | 62 | 8 | 32 | 72 |
+| last60d | 2026-10-02 | 0 | 209 | 94 | 19 | 78 | 194 |
+| 90d | 2026-09-02 | 0 | 291 | 122 | 39 | 91 | 298 |
+| last180d | 2026-06-04 | 0 | 400 | 171 | 83 | 152 | 424 |
+| 360d | 2025-12-06 | 0 | 974 | 252 | 311 | 301 | 1065 |
+| last720d | 2024-12-11 | 0 | 1860 | 409 | 882 | 628 | 1885 |
 
 ## Improve this data
 
@@ -58,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:54:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:34:07Z._
