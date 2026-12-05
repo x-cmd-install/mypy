@@ -14,11 +14,11 @@ x install mypy
 
 ## Code insight
 
-Total: **201,713** lines of code across **653** files in the top 5 languages.
+Total: **201,808** lines of code across **653** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 153,345 | 15,636 | 22,583 | 450 |
+| Python | 153,440 | 15,649 | 22,589 | 450 |
 | C | 17,700 | 2,368 | 2,138 | 94 |
 | ReStructuredText | 14,311 | 0 | 6,199 | 63 |
 | CHeader | 8,605 | 1,352 | 1,348 | 35 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,749 · **Forks**: 3,546 · **Open issues**: 12,277 · **Contributors**: 825
+- **Stars**: 20,756 · **Forks**: 3,547 · **Open issues**: 12,277 · **Contributors**: 825
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8209 · **Open PRs**: 562 · **Closed issues**: 9566 · **Open issues**: 2711 · **Commits**: 14078
+- **Releases**: 0 · **Merged PRs**: 8212 · **Open PRs**: 563 · **Closed issues**: 9566 · **Open issues**: 2711 · **Commits**: 14081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 80 | 55 | 8 | 28 | 81 |
-| last60d | 2026-10-05 | 0 | 202 | 86 | 17 | 76 | 203 |
-| 90d | 2026-09-05 | 0 | 296 | 114 | 38 | 88 | 307 |
-| last180d | 2026-06-07 | 0 | 408 | 165 | 85 | 148 | 433 |
-| 360d | 2025-12-09 | 0 | 975 | 244 | 312 | 300 | 1074 |
-| last720d | 2024-12-14 | 0 | 1860 | 403 | 883 | 628 | 1889 |
+| 30d | 2026-11-05 | 0 | 81 | 56 | 8 | 26 | 84 |
+| last60d | 2026-10-06 | 0 | 200 | 85 | 17 | 75 | 206 |
+| 90d | 2026-09-06 | 0 | 298 | 114 | 38 | 86 | 310 |
+| last180d | 2026-06-08 | 0 | 411 | 166 | 85 | 147 | 436 |
+| 360d | 2025-12-10 | 0 | 973 | 245 | 311 | 300 | 1077 |
+| last720d | 2024-12-15 | 0 | 1861 | 404 | 883 | 627 | 1888 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:49:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:54:11Z._
