@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,756 · **Forks**: 3,547 · **Open issues**: 12,277 · **Contributors**: 825
+- **Stars**: 20,758 · **Forks**: 3,548 · **Open issues**: 12,277 · **Contributors**: 825
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 81 | 56 | 8 | 26 | 84 |
-| last60d | 2026-10-06 | 0 | 200 | 85 | 17 | 75 | 206 |
-| 90d | 2026-09-06 | 0 | 298 | 114 | 38 | 86 | 310 |
-| last180d | 2026-06-08 | 0 | 411 | 166 | 85 | 147 | 436 |
-| 360d | 2025-12-10 | 0 | 973 | 245 | 311 | 300 | 1077 |
-| last720d | 2024-12-15 | 0 | 1861 | 404 | 883 | 627 | 1888 |
+| 30d | 2026-11-06 | 0 | 78 | 56 | 8 | 24 | 62 |
+| last60d | 2026-10-07 | 0 | 191 | 82 | 17 | 73 | 171 |
+| 90d | 2026-09-07 | 0 | 294 | 113 | 37 | 86 | 293 |
+| last180d | 2026-06-09 | 0 | 410 | 166 | 84 | 146 | 425 |
+| 360d | 2025-12-11 | 0 | 972 | 243 | 310 | 297 | 1046 |
+| last720d | 2024-12-16 | 0 | 1859 | 404 | 883 | 626 | 1887 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:54:11Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:40:44Z._
