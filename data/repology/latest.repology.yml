@@ -1,4 +1,4 @@
-- repo: kali_rolling
+- repo: deepin_23
   subrepo: main
   srcname: mypy
   binnames:
@@ -6,60 +6,51 @@
     - mypy-doc
     - python3-mypy
   visiblename: mypy
-  version: 2.4.1
-  origversion: 2.4.1-1
-  status: newest
+  version: 1.9.0
+  origversion: 1.9.0-4
+  status: outdated
   maintainers:
     - team+python@tracker.debian.org
     - crusoe@debian.org
   categories:
-    - misc
-- repo: homebrew
-  srcname: mypy
-  visiblename: mypy
-  version: 2.4.1
-  origversion: null
-  status: newest
-  summary: Experimental optional static type checker for Python
-- repo: pkgsrc_2026_2
-  srcname: lang/py-mypy
-  binname: py313-mypy
-  visiblename: lang/py-mypy
-  version: 2.1.0
+    - utils
+- repo: nix_stable_25_05
+  srcname: python312Packages.mypy
+  visiblename: python3.12-mypy
+  version: 1.15.0
   origversion: null
   status: outdated
   summary: Optional static typing for Python
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - lang
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: mypy
-  binnames:
-    - mypy
-    - mypy-doc
-    - python3-mypy
-  visiblename: mypy
-  version: "0.560"
-  origversion: 0.560-1
-  status: outdated
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - michael.crusoe@gmail.com
-  categories:
-    - universe/misc
-- repo: msys2_mingw
-  subrepo: x86_64
-  srcname: mingw-w64-mypy
-  binname: mingw-w64-x86_64-mypy
-  visiblename: mingw-w64-x86_64-mypy
-  version: 2.4.1
-  origversion: 2.4.1-1
-  status: newest
-  summary: Optional static typing for Python 3 (PEP484) (mingw-w64)
+    - daiderd@gmail.com
   licenses:
-    - spdx:MIT
+    - MIT
+  categories:
+    - python312Packages
+- repo: nix_stable_25_05
+  srcname: python313Packages.mypy
+  visiblename: python3.13-mypy
+  version: 1.15.0
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
+- repo: nix_stable_25_05
+  srcname: mypy
+  visiblename: mypy
+  version: 1.15.0
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: python-mypy
   visiblename: python-mypy
@@ -69,19 +60,6 @@
   summary: Optional static typing for Python 3 (PEP484)
   licenses:
     - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: py3-mypy
-  binname: py3-mypy
-  visiblename: py3-mypy
-  version: "0.991"
-  origversion: 0.991-r0
-  status: outdated
-  summary: Optional static typing for Python (PEP484)
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: py3-mypy
@@ -258,6 +236,48 @@
   visiblename: py3-mypy-pyc
   version: 1.19.1
   origversion: 1.19.1-r2
+  status: outdated
+  summary: Precompiled Python bytecode for py3-mypy
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-mypy
+  binname: py3-mypy
+  visiblename: py3-mypy
+  version: 2.4.0
+  origversion: 2.4.0-r0
+  status: outdated
+  summary: Optional static typing for Python (PEP484)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: mypy
+  binnames:
+    - mypy
+    - mypy-doc
+    - python3-mypy
+  visiblename: mypy
+  version: 1.0.1
+  origversion: 1.0.1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - crusoe@debian.org
+  categories:
+    - misc
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-mypy
+  binname: py3-mypy-pyc
+  visiblename: py3-mypy-pyc
+  version: 2.4.0
+  origversion: 2.4.0-r0
   status: outdated
   summary: Precompiled Python bytecode for py3-mypy
   maintainers:
@@ -313,7 +333,7 @@
     - python3-module-mypyc
   visiblename: python3-module-mypy
   version: 2.4.1
-  origversion: 2.4.1-alt1
+  origversion: 2.4.1-alt2
   status: newest
   summary: Optional static typing for Python
   maintainers:
@@ -547,22 +567,6 @@
     - crusoe@debian.org
   categories:
     - misc
-- repo: deepin_23
-  subrepo: main
-  srcname: mypy
-  binnames:
-    - mypy
-    - mypy-doc
-    - python3-mypy
-  visiblename: mypy
-  version: 1.9.0
-  origversion: 1.9.0-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - crusoe@debian.org
-  categories:
-    - utils
 - repo: deepin_25
   subrepo: main
   srcname: mypy
@@ -662,42 +666,14 @@
   subrepo: python
   srcname: dev-python/mypy
   visiblename: dev-python/mypy
-  version: 2.4.0
+  version: 2.4.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Optional static typing for Python
   maintainers:
     - fallback-mnt-exherbo@repology
   categories:
     - dev-python
-- repo: fedora_39
-  subrepo: updates
-  srcname: python3-mypy
-  binnames:
-    - python3-mypy
-  visiblename: python3-mypy
-  version: 1.8.0
-  origversion: 1.8.0-1.fc39
-  status: outdated
-  summary: A static type checker for Python
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: python3-mypy
-  binnames:
-    - python3-mypy
-  visiblename: python3-mypy
-  version: 1.5.1
-  origversion: 1.5.1-1.fc39
-  status: legacy
-  summary: A static type checker for Python
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: python3-mypy
@@ -727,20 +703,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: python3-mypy
-  binnames:
-    - python3-mypy
-  visiblename: python3-mypy
-  version: 1.11.2
-  origversion: 1.11.2-1.fc41
-  status: legacy
-  summary: A static type checker for Python
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: python3-mypy
   binnames:
@@ -749,6 +711,20 @@
   version: 1.16.0
   origversion: 1.16.0-1.fc41
   status: outdated
+  summary: A static type checker for Python
+  licenses:
+    - MIT and Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: python3-mypy
+  binnames:
+    - python3-mypy
+  visiblename: python3-mypy
+  version: 1.11.2
+  origversion: 1.11.2-1.fc41
+  status: legacy
   summary: A static type checker for Python
   licenses:
     - MIT and Apache-2.0
@@ -834,6 +810,22 @@
     - MIT and Apache-2.0
   categories:
     - Unspecified
+- repo: raspbian_stable
+  subrepo: main
+  srcname: mypy
+  binnames:
+    - mypy
+    - mypy-doc
+    - python3-mypy
+  visiblename: mypy
+  version: 1.15.0
+  origversion: 1.15.0-5
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - crusoe@debian.org
+  categories:
+    - misc
 - repo: fedora_rawhide
   subrepo: development
   srcname: python3-mypy
@@ -881,19 +873,6 @@
 - repo: gentoo
   srcname: dev-python/mypy
   visiblename: dev-python/mypy
-  version: 2.4.0
-  origversion: null
-  status: legacy
-  summary: Optional static typing for Python
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-python
-- repo: gentoo
-  srcname: dev-python/mypy
-  visiblename: dev-python/mypy
   version: 1.20.2
   origversion: null
   status: legacy
@@ -917,19 +896,6 @@
     - MIT
   categories:
     - dev-python
-- repo: gentoo
-  srcname: dev-python/mypy
-  visiblename: dev-python/mypy
-  version: 2.3.1
-  origversion: null
-  status: legacy
-  summary: Optional static typing for Python
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-python
 - repo: gnuguix
   srcname: python-mypy
   binname: python-mypy
@@ -941,10 +907,33 @@
 - repo: homebrew
   srcname: mypy
   visiblename: mypy
+  version: 2.4.1
+  origversion: null
+  status: newest
+  summary: Experimental optional static type checker for Python
+- repo: homebrew
+  srcname: mypy
+  visiblename: mypy
   version: HEAD
   origversion: null
   status: rolling
   summary: Experimental optional static type checker for Python
+- repo: kali_rolling
+  subrepo: main
+  srcname: mypy
+  binnames:
+    - mypy
+    - mypy-doc
+    - python3-mypy
+  visiblename: mypy
+  version: 2.4.1
+  origversion: 2.4.1-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - crusoe@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-python/mypy
   visiblename: dev-python/mypy
@@ -1013,32 +1002,6 @@
 - repo: liguros_develop
   srcname: dev-python/mypy
   visiblename: dev-python/mypy
-  version: 2.3.1
-  origversion: null
-  status: legacy
-  summary: Optional static typing for Python
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-python
-- repo: liguros_develop
-  srcname: dev-python/mypy
-  visiblename: dev-python/mypy
-  version: 2.4.0
-  origversion: null
-  status: legacy
-  summary: Optional static typing for Python
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-python
-- repo: liguros_develop
-  srcname: dev-python/mypy
-  visiblename: dev-python/mypy
   version: 2.2.0
   origversion: null
   status: legacy
@@ -1081,6 +1044,21 @@
     - python
 - repo: macports
   srcname: python/py-mypy
+  binname: py311-mypy
+  visiblename: py311-mypy
+  version: 2.4.1
+  origversion: null
+  status: newest
+  summary: Optional static typing for Python
+  maintainers:
+    - toby@macports
+    - tobypeterson@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-mypy
   binname: py312-mypy
   visiblename: py312-mypy
   version: 2.4.1
@@ -1098,21 +1076,6 @@
   srcname: python/py-mypy
   binname: py313-mypy
   visiblename: py313-mypy
-  version: 2.4.1
-  origversion: null
-  status: newest
-  summary: Optional static typing for Python
-  maintainers:
-    - toby@macports
-    - tobypeterson@github
-  licenses:
-    - MIT
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-mypy
-  binname: py311-mypy
-  visiblename: py311-mypy
   version: 2.4.1
   origversion: null
   status: newest
@@ -1173,10 +1136,16 @@
   srcname: python-mypy
   binnames:
     - python3-mypy
+    - python3-mypy+dmypy
+    - python3-mypy+faster-cache
+    - python3-mypy+install-types
+    - python3-mypy+mypyc
+    - python3-mypy+native-parser
+    - python3-mypy+reports
   visiblename: python-mypy
-  version: 1.15.0
-  origversion: 1.15.0-2.mga10
-  status: outdated
+  version: 2.4.1
+  origversion: 2.4.1-1.mga11
+  status: newest
   summary: A static type checker for Python
   licenses:
     - MIT and ASL 2.0
@@ -1235,6 +1204,17 @@
   summary: Optional static typing for Python 3 (PEP484) (mingw-w64)
   licenses:
     - spdx:MIT
+- repo: msys2_mingw
+  subrepo: x86_64
+  srcname: mingw-w64-mypy
+  binname: mingw-w64-x86_64-mypy
+  visiblename: mingw-w64-x86_64-mypy
+  version: 2.4.1
+  origversion: 2.4.1-1
+  status: newest
+  summary: Optional static typing for Python 3 (PEP484) (mingw-w64)
+  licenses:
+    - spdx:MIT
 - repo: msys2_ucrt64
   srcname: mingw-w64-mypy
   binname: mingw-w64-ucrt-x86_64-mypy
@@ -1283,6 +1263,17 @@
   licenses:
     - MIT
 - repo: nix_stable_24_11
+  srcname: mypy
+  visiblename: mypy
+  version: 1.11.2
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
   srcname: python312Packages.mypy
   visiblename: python3.12-mypy
   version: 1.11.2
@@ -1308,122 +1299,61 @@
     - MIT
   categories:
     - python311Packages
-- repo: nix_stable_24_11
-  srcname: mypy
-  visiblename: mypy
-  version: 1.11.2
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: mypy
-  visiblename: mypy
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: python312Packages.mypy
-  visiblename: python3.12-mypy
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
-- repo: nix_stable_25_05
-  srcname: python313Packages.mypy
-  visiblename: python3.13-mypy
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
-  srcname: python312Packages.mypy
-  visiblename: python3.12-mypy
-  version: 1.17.1
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
-- repo: nix_stable_25_11
-  srcname: python313Packages.mypy
-  visiblename: python3.13-mypy
-  version: 1.17.1
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
-  srcname: mypy
-  visiblename: mypy
-  version: 1.17.1
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: python313Packages.mypy
-  visiblename: mypy
-  version: 1.20.1
-  origversion: null
-  status: outdated
-  summary: Optional static typing for Python
-  maintainers:
-    - daiderd@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: ubuntu_20_04
-  subrepo: focal/universe
+- repo: raspbian_testing
+  subrepo: main
   srcname: mypy
   binnames:
     - mypy
     - mypy-doc
     - python3-mypy
   visiblename: mypy
-  version: "0.761"
-  origversion: 0.761-1build1
-  status: outdated
+  version: 2.4.1
+  origversion: 2.4.1-1
+  status: newest
   maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - michael.crusoe@gmail.com
+    - team+python@tracker.debian.org
+    - crusoe@debian.org
   categories:
-    - universe/misc
-- repo: nix_stable_26_05
+    - misc
+- repo: nix_stable_25_11
+  srcname: python313Packages.mypy
+  visiblename: python3.13-mypy
+  version: 1.17.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
+- repo: nix_stable_25_11
   srcname: mypy
+  visiblename: mypy
+  version: 1.17.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: python312Packages.mypy
+  visiblename: python3.12-mypy
+  version: 1.17.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
+- repo: nix_stable_26_05
+  srcname: python313Packages.mypy
   visiblename: mypy
   version: 1.20.1
   origversion: null
@@ -1433,6 +1363,8 @@
     - daiderd@gmail.com
   licenses:
     - MIT
+  categories:
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: python314Packages.mypy
   visiblename: mypy
@@ -1446,7 +1378,18 @@
     - MIT
   categories:
     - python314Packages
-- repo: nix_unstable
+- repo: nix_stable_26_05
+  srcname: mypy
+  visiblename: mypy
+  version: 1.20.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - daiderd@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: python314Packages.mypy
   visiblename: mypy
   version: 2.3.1
@@ -1459,6 +1402,30 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_stable_26_11
+  srcname: mypy
+  visiblename: mypy
+  version: 2.3.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - brockjamesmorgan@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: python313Packages.mypy
+  visiblename: mypy
+  version: 2.3.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - brockjamesmorgan@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: nix_unstable
   srcname: python313Packages.mypy
   visiblename: mypy
@@ -1483,6 +1450,19 @@
     - brockjamesmorgan@gmail.com
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: python314Packages.mypy
+  visiblename: mypy
+  version: 2.3.1
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - brockjamesmorgan@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
 - repo: openbsd
   srcname: devel/py-mypy
   binname: py3-mypy
@@ -1495,22 +1475,6 @@
     - ports@openbsd.org
   categories:
     - devel
-- repo: openeuler_22_03_lts_sp1
-  srcname: python-mypy
-  binnames:
-    - python3-mypy
-    - python-mypy-help
-    - python-mypy-debuginfo
-    - python-mypy-debugsource
-  visiblename: python-mypy
-  version: "0.901"
-  origversion: 0.901-1.oe2203sp1
-  status: outdated
-  summary: Optional static typing for Python
-  licenses:
-    - MIT and Python-2.0
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: python-mypy
   binnames:
@@ -1720,17 +1684,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: mypy
-  binname: mypy
-  visiblename: mypy
-  version: 2.4.0
-  origversion: 2.4.0-1
-  status: outdated
-  summary: Optional static typing for Python (PEP484)
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: mypy
@@ -1748,7 +1701,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: mypy
   binnames:
     - mypy
@@ -1764,7 +1717,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: mypy
   binnames:
     - mypy
@@ -1802,6 +1755,18 @@
     - MIT
   categories:
     - library
+- repo: pkgsrc_2026_2
+  srcname: lang/py-mypy
+  binname: py313-mypy
+  visiblename: lang/py-mypy
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: Optional static typing for Python
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - lang
 - repo: pkgsrc_2026_3
   srcname: lang/py-mypy
   binname: py313-mypy
@@ -1872,54 +1837,6 @@
   origversion: null
   status: newest
   summary: Optional static typing for Python
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: mypy
-  binnames:
-    - mypy
-    - mypy-doc
-    - python3-mypy
-  visiblename: mypy
-  version: 1.0.1
-  origversion: 1.0.1-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - crusoe@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: mypy
-  binnames:
-    - mypy
-    - mypy-doc
-    - python3-mypy
-  visiblename: mypy
-  version: 1.15.0
-  origversion: 1.15.0-5
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - crusoe@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: mypy
-  binnames:
-    - mypy
-    - mypy-doc
-    - python3-mypy
-  visiblename: mypy
-  version: 2.4.1
-  origversion: 2.4.1-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - crusoe@debian.org
-  categories:
-    - misc
 - repo: ravenports
   srcname: python-mypy
   binname: python-mypy
@@ -2012,6 +1929,38 @@
     - adamjstewart@spack
   licenses:
     - MIT AND PSF-2.0
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: mypy
+  binnames:
+    - mypy
+    - mypy-doc
+    - python3-mypy
+  visiblename: mypy
+  version: "0.560"
+  origversion: 0.560-1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - michael.crusoe@gmail.com
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: mypy
+  binnames:
+    - mypy
+    - mypy-doc
+    - python3-mypy
+  visiblename: mypy
+  version: "0.761"
+  origversion: 0.761-1build1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - michael.crusoe@gmail.com
+  categories:
+    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: mypy
@@ -2161,9 +2110,9 @@
   srcname: python3-mypy
   binname: python3-mypy
   visiblename: python3-mypy
-  version: 2.1.0
-  origversion: 2.1.0_1
-  status: outdated
+  version: 2.4.1
+  origversion: 2.4.1_1
+  status: newest
   summary: Optional static typing for Python3
   maintainers:
     - duncaen@voidlinux.org
