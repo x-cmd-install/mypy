@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,757 · **Forks**: 3,499 · **Open issues**: 12,279 · **Contributors**: 826
+- **Stars**: 20,757 · **Forks**: 3,494 · **Open issues**: 12,279 · **Contributors**: 826
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8214 · **Open PRs**: 562 · **Closed issues**: 9567 · **Open issues**: 2712 · **Commits**: 14083
+- **Releases**: 0 · **Merged PRs**: 8214 · **Open PRs**: 564 · **Closed issues**: 9567 · **Open issues**: 2712 · **Commits**: 14083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 79 | 53 | 7 | 23 | 65 |
-| last60d | 2026-10-09 | 0 | 184 | 80 | 18 | 71 | 174 |
-| 90d | 2026-09-09 | 0 | 291 | 111 | 38 | 86 | 296 |
-| last180d | 2026-06-11 | 0 | 412 | 165 | 84 | 146 | 428 |
-| 360d | 2025-12-13 | 0 | 969 | 241 | 311 | 296 | 1049 |
-| last720d | 2024-12-18 | 0 | 1855 | 403 | 882 | 626 | 1886 |
-
-## Distribution status
-
-Reported by **158** distros on [repology.org](https://repology.org/project/mypy). **32** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.4.1` | ✅ latest |
-| Debian 14 | `2.4.1` | ✅ latest |
-| Debian 13 | `1.15.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.19.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.0` | ⚠️ outdated |
-| Arch | `2.4.0` | ⚠️ outdated |
-| Homebrew | `2.4.1` | ✅ latest |
-| Fedora rawhide | `1.18.2` | ⚠️ outdated |
-| Nix unstable | `2.3.1` | ⚠️ outdated |
-| Void | `2.4.1` | ✅ latest |
-| Alpine edge | `2.4.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.4.0` | ⚠️ outdated |
+| 30d | 2026-11-09 | 0 | 65 | 52 | 6 | 23 | 65 |
+| last60d | 2026-10-10 | 0 | 177 | 79 | 18 | 68 | 174 |
+| 90d | 2026-09-10 | 0 | 290 | 111 | 38 | 85 | 296 |
+| last180d | 2026-06-12 | 0 | 412 | 167 | 84 | 145 | 428 |
+| 360d | 2025-12-14 | 0 | 965 | 243 | 310 | 296 | 1049 |
+| last720d | 2024-12-19 | 0 | 1851 | 405 | 879 | 626 | 1884 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:00:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:32:26Z._
