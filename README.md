@@ -20,7 +20,7 @@ Total: **201,816** lines of code across **653** files in the top 5 languages.
 |----------|-----:|---------:|-------:|------:|
 | Python | 153,448 | 15,651 | 22,585 | 450 |
 | C | 17,700 | 2,368 | 2,138 | 94 |
-| ReStructuredText | 14,311 | 0 | 6,199 | 63 |
+| ReStructuredText | 14,311 | 0 | 6,198 | 63 |
 | CHeader | 8,605 | 1,352 | 1,348 | 35 |
 | Cpp | 6,425 | 2,225 | 1,277 | 11 |
 
@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,760 · **Forks**: 3,496 · **Open issues**: 12,279 · **Contributors**: 826
+- **Stars**: 20,763 · **Forks**: 3,499 · **Open issues**: 12,280 · **Contributors**: 826
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8214 · **Open PRs**: 578 · **Closed issues**: 9567 · **Open issues**: 2712 · **Commits**: 14083
+- **Releases**: 0 · **Merged PRs**: 8215 · **Open PRs**: 579 · **Closed issues**: 9567 · **Open issues**: 2713 · **Commits**: 14084
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 58 | 65 | 6 | 22 | 65 |
-| last60d | 2026-10-11 | 0 | 176 | 90 | 18 | 66 | 174 |
-| 90d | 2026-09-11 | 0 | 290 | 124 | 37 | 84 | 296 |
-| last180d | 2026-06-13 | 0 | 412 | 180 | 84 | 145 | 428 |
-| 360d | 2025-12-15 | 0 | 962 | 256 | 309 | 294 | 1049 |
-| last720d | 2024-12-20 | 0 | 1849 | 419 | 878 | 626 | 1877 |
+| 30d | 2026-11-11 | 0 | 57 | 65 | 6 | 23 | 66 |
+| last60d | 2026-10-12 | 0 | 173 | 90 | 17 | 65 | 175 |
+| 90d | 2026-09-12 | 0 | 289 | 125 | 36 | 85 | 297 |
+| last180d | 2026-06-14 | 0 | 413 | 180 | 84 | 146 | 429 |
+| 360d | 2025-12-16 | 0 | 960 | 256 | 308 | 293 | 1050 |
+| last720d | 2024-12-21 | 0 | 1848 | 420 | 876 | 625 | 1875 |
+
+## Distribution status
+
+Reported by **158** distros on [repology.org](https://repology.org/project/mypy). **32** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.4.1` | ✅ latest |
+| Debian 14 | `2.4.1` | ✅ latest |
+| Debian 13 | `1.15.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.19.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.9.0` | ⚠️ outdated |
+| Arch | `2.4.0` | ⚠️ outdated |
+| Homebrew | `2.4.1` | ✅ latest |
+| Fedora rawhide | `1.18.2` | ⚠️ outdated |
+| Nix unstable | `2.3.1` | ⚠️ outdated |
+| Void | `2.4.1` | ✅ latest |
+| Alpine edge | `2.4.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:21:44Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:04:51Z._
