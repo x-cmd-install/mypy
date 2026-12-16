@@ -46,37 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8220 · **Open PRs**: 594 · **Closed issues**: 9567 · **Open issues**: 2718 · **Commits**: 14089
+- **Releases**: 0 · **Merged PRs**: 8220 · **Open PRs**: 590 · **Closed issues**: 9567 · **Open issues**: 2718 · **Commits**: 14089
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 39 | 69 | 4 | 23 | 46 |
-| last60d | 2026-10-16 | 0 | 162 | 100 | 17 | 66 | 149 |
-| 90d | 2026-09-16 | 0 | 276 | 141 | 34 | 87 | 274 |
-| last180d | 2026-06-18 | 0 | 411 | 196 | 81 | 150 | 427 |
-| 360d | 2025-12-20 | 0 | 963 | 271 | 303 | 288 | 1052 |
-| last720d | 2024-12-25 | 0 | 1844 | 435 | 875 | 627 | 1876 |
-
-## Distribution status
-
-Reported by **158** distros on [repology.org](https://repology.org/project/mypy). **32** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.4.1` | ✅ latest |
-| Debian 14 | `2.4.1` | ✅ latest |
-| Debian 13 | `1.15.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.19.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.0` | ⚠️ outdated |
-| Arch | `2.4.0` | ⚠️ outdated |
-| Homebrew | `2.4.1` | ✅ latest |
-| Fedora rawhide | `1.18.2` | ⚠️ outdated |
-| Nix unstable | `2.3.1` | ⚠️ outdated |
-| Void | `2.4.1` | ✅ latest |
-| Alpine edge | `2.4.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.4.0` | ⚠️ outdated |
+| 30d | 2026-11-16 | 0 | 34 | 65 | 4 | 21 | 46 |
+| last60d | 2026-10-17 | 0 | 160 | 96 | 17 | 64 | 149 |
+| 90d | 2026-09-17 | 0 | 273 | 137 | 34 | 87 | 274 |
+| last180d | 2026-06-19 | 0 | 410 | 192 | 80 | 150 | 427 |
+| 360d | 2025-12-21 | 0 | 962 | 267 | 299 | 288 | 1052 |
+| last720d | 2024-12-26 | 0 | 1844 | 431 | 875 | 626 | 1871 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:49:33Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:37:11Z._
