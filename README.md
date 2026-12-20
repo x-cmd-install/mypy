@@ -14,11 +14,11 @@ x install mypy
 
 ## Code insight
 
-Total: **202,160** lines of code across **653** files in the top 5 languages.
+Total: **202,240** lines of code across **653** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 153,796 | 15,670 | 22,611 | 450 |
+| Python | 153,876 | 15,680 | 22,613 | 450 |
 | C | 17,700 | 2,368 | 2,138 | 94 |
 | ReStructuredText | 14,311 | 0 | 6,198 | 63 |
 | CHeader | 8,605 | 1,352 | 1,348 | 35 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,774 · **Forks**: 3,512 · **Open issues**: 12,287 · **Contributors**: 828
+- **Stars**: 20,776 · **Forks**: 3,514 · **Open issues**: 12,288 · **Contributors**: 829
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8223 · **Open PRs**: 596 · **Closed issues**: 9568 · **Open issues**: 2719 · **Commits**: 14092
+- **Releases**: 0 · **Merged PRs**: 8225 · **Open PRs**: 597 · **Closed issues**: 9569 · **Open issues**: 2719 · **Commits**: 14094
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 33 | 69 | 2 | 16 | 49 |
-| last60d | 2026-10-20 | 0 | 151 | 102 | 16 | 64 | 152 |
-| 90d | 2026-09-20 | 0 | 270 | 140 | 33 | 88 | 277 |
-| last180d | 2026-06-22 | 0 | 409 | 198 | 79 | 150 | 430 |
-| 360d | 2025-12-24 | 0 | 960 | 273 | 295 | 288 | 1055 |
-| last720d | 2024-12-29 | 0 | 1833 | 433 | 872 | 627 | 1866 |
+| 30d | 2026-11-20 | 0 | 34 | 70 | 3 | 16 | 33 |
+| last60d | 2026-10-21 | 0 | 136 | 103 | 16 | 57 | 134 |
+| 90d | 2026-09-21 | 0 | 269 | 140 | 33 | 88 | 260 |
+| last180d | 2026-06-23 | 0 | 410 | 199 | 80 | 148 | 429 |
+| 360d | 2025-12-25 | 0 | 961 | 273 | 294 | 287 | 1051 |
+| last720d | 2024-12-30 | 0 | 1821 | 434 | 868 | 626 | 1864 |
 
 ## Distribution status
 
-Reported by **155** distros on [repology.org](https://repology.org/project/mypy). **10** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+Reported by **155** distros on [repology.org](https://repology.org/project/mypy). **14** are ✅ on the latest upstream release, **131** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,4 +87,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:17:59Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:07:31Z._
