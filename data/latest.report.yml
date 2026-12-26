@@ -2,28 +2,28 @@ about:
   description: "Optional static typing for Python"
   license: NOASSERTION
   homepage: https://www.mypy-lang.org/
-  head: 29081ec
+  head: cf6a170
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:08:11Z
+  collectedAt: 2026-12-26T05:58:10Z
 timeline:
   created: 2012-12-07
-  lastCommit: 2026-12-24
+  lastCommit: 2026-12-25
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
   star: 20791
   watcher: 229
-  fork: 3471
+  fork: 3470
   release: 0
   contributor: 830
-  pullRequest: 10271
+  pullRequest: 10277
   issue: 12305
 language:
-  Python: 7513024
+  Python: 7518383
   C: 998170
   C++: 117700
   XSLT: 8510
@@ -34,71 +34,71 @@ language:
   Emacs Lisp: 771
   Makefile: 634
   Dockerfile: 235
-totalBytes: 8650618
+totalBytes: 8655977
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
-    mergedPR: 40
+    mergedPR: 33
     openPR: 91
     closedIssue: 4
-    openIssue: 30
-    commit: 44
+    openIssue: 28
+    commit: 46
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
-    mergedPR: 138
-    openPR: 125
+    mergedPR: 140
+    openPR: 127
     closedIssue: 14
-    openIssue: 66
-    commit: 145
+    openIssue: 65
+    commit: 147
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 0
-    mergedPR: 267
-    openPR: 157
-    closedIssue: 31
+    mergedPR: 266
+    openPR: 160
+    closedIssue: 29
     openIssue: 103
-    commit: 271
+    commit: 273
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 0
-    mergedPR: 419
-    openPR: 227
+    mergedPR: 418
+    openPR: 230
     closedIssue: 79
-    openIssue: 161
-    commit: 440
+    openIssue: 160
+    commit: 442
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 0
-    mergedPR: 961
-    openPR: 301
-    closedIssue: 287
-    openIssue: 301
-    commit: 1062
+    mergedPR: 963
+    openPR: 304
+    closedIssue: 284
+    openIssue: 298
+    commit: 1064
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 0
     mergedPR: 1820
-    openPR: 462
-    closedIssue: 864
-    openIssue: 636
-    commit: 1851
+    openPR: 465
+    closedIssue: 863
+    openIssue: 635
+    commit: 1853
 total:
   release: 0
-  mergedPR: 8236
-  openPR: 626
+  mergedPR: 8238
+  openPR: 629
   closedIssue: 9570
   openIssue: 2735
-  commit: 14105
+  commit: 14107
 ---
 path: /home/runner/.x-repo/github.com/python/mypy
-collectedAt: 2026-12-25T06:08:27Z
+collectedAt: 2026-12-26T05:58:25Z
 loc:
   Python:
-    code: 153952
-    comments: 15687
-    blanks: 22622
+    code: 154052
+    comments: 15697
+    blanks: 22629
     files: 450
   C:
     code: 17696
@@ -191,9 +191,9 @@ loc:
     blanks: 26
     files: 8
 total:
-  code: 202805
-  comments: 29350
-  blanks: 36206
+  code: 202905
+  comments: 29360
+  blanks: 36213
   files: 710
 ---
 date: "2026-11-23"
