@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,802 · **Forks**: 3,481 · **Open issues**: 12,323 · **Contributors**: 831
+- **Stars**: 20,799 · **Forks**: 3,481 · **Open issues**: 12,323 · **Contributors**: 830
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8249 · **Open PRs**: 643 · **Closed issues**: 9572 · **Open issues**: 2751 · **Commits**: 14118
+- **Releases**: 0 · **Merged PRs**: 8249 · **Open PRs**: 649 · **Closed issues**: 9572 · **Open issues**: 2751 · **Commits**: 14118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 39 | 105 | 5 | 44 | 44 |
-| last60d | 2026-10-31 | 0 | 137 | 143 | 15 | 76 | 134 |
-| 90d | 2026-10-01 | 0 | 262 | 172 | 29 | 119 | 259 |
-| last180d | 2026-07-03 | 0 | 422 | 245 | 79 | 175 | 438 |
-| 360d | 2026-01-04 | 0 | 967 | 317 | 281 | 311 | 1060 |
-| last720d | 2025-01-09 | 0 | 1826 | 479 | 859 | 650 | 1856 |
+| 30d | 2026-12-01 | 0 | 37 | 106 | 5 | 43 | 44 |
+| last60d | 2026-11-01 | 0 | 137 | 149 | 15 | 73 | 134 |
+| 90d | 2026-10-02 | 0 | 258 | 178 | 26 | 119 | 259 |
+| last180d | 2026-07-04 | 0 | 422 | 251 | 79 | 175 | 438 |
+| 360d | 2026-01-05 | 0 | 966 | 321 | 277 | 310 | 1060 |
+| last720d | 2025-01-10 | 0 | 1825 | 485 | 855 | 646 | 1856 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for mypy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:36:39Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:30:13Z._
